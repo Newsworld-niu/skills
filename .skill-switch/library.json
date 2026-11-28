@@ -827,7 +827,9 @@
       "id": "02f38bde-3bc7-4b6d-afad-8416b1f56a93",
       "name": "Obsidian",
       "kind": "skill",
-      "itemIds": []
+      "itemIds": [
+        "c130cbe0-b653-4d9f-933b-236650ee697c"
+      ]
     }
   ]
 }
